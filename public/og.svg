@@ -1,0 +1,18 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="630" fill="#0F172A" />
+  <rect x="80" y="80" width="1040" height="470" rx="48" fill="#FFFFFF" />
+  <rect x="120" y="130" width="200" height="56" rx="28" fill="#0066CC" />
+  <text x="150" y="166" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#FFFFFF" font-weight="700">
+    Capolavoro 2026
+  </text>
+  <text x="120" y="260" font-family="Arial, Helvetica, sans-serif" font-size="52" fill="#0F172A" font-weight="700">
+    Problem Solving in ambito IT
+  </text>
+  <text x="120" y="330" font-family="Arial, Helvetica, sans-serif" font-size="28" fill="#374151">
+    Esperienza Beta80, caso studio e metodologia professionale
+  </text>
+  <rect x="120" y="390" width="240" height="48" rx="24" fill="#E6EDF7" />
+  <text x="145" y="420" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#0066CC" font-weight="600">
+    Documentazione
+  </text>
+</svg>
